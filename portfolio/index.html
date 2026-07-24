@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Materialize - Compiled and minified CSS-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/css/materialize.min.css" />
+  <!-- Font Awesome Icon - CSS-->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom Styles-->
+  <link rel="stylesheet" href="assets/css/style.css" />
+  
+  <title>Thokala Trivikram Reddy | AI & Full Stack Developer</title>
+
+  <!-- Open Graph-->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Thokala Trivikram Reddy | AI & Full Stack Developer" />
+  <meta property="og:description" content="Portfolio of Thokala Trivikram Reddy - B.Tech CSE (AIML) Student, Machine Learning & Full Stack Developer." />
+  <meta name="author" content="Thokala Trivikram Reddy" />
+  <meta name="description" content="B.Tech Computer Science (AIML) student specializing in Python, React, Machine Learning, Flask, and Full Stack Engineering." />
+  <meta name="theme-color" content="#004d40" />
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    .skill-chip {
+      display: inline-block;
+      padding: 6px 14px;
+      margin: 4px;
+      background: #e0f2f1;
+      color: #004d40;
+      font-weight: 500;
+      border-radius: 20px;
+      font-size: 14px;
+      border: 1px solid #b2dfdb;
+      transition: all 0.2s ease-in-out;
+    }
+    .skill-chip:hover {
+      background: #004d40;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+    .cert-card {
+      padding: 16px;
+      border-left: 4px solid #004d40;
+      background: #f9f9f9;
+      margin-bottom: 15px;
+      border-radius: 4px;
+    }
+    .cert-badge {
+      background: #ff6f00;
+      color: white;
+      padding: 2px 8px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .project-tech {
+      font-size: 0.85rem;
+      color: #00796b;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <!-- Navigation Menu-->
+  <!-- Desktop Nav -->
+  <nav class="hide-on-small-only">
+    <ul class="side-nav fixed section table-of-contents">
+
+      <li class="logo">
+        <a id="logo-container" aria-label="Navigate to top" href="#intro" class="brand-logo grey-blue-text">
+          <img src="assets/img/trivikram-profile.jpg" onerror="this.onerror=null; this.src='assets/img/my-passport-photo-square.jpg';" class="circle img-responsive profile-pic" alt="Thokala Trivikram Reddy">
+        </a>
+      </li>
+
+      <li class="bold">
+        <a aria-label="Navigate to About" href="#about" class="waves-effect waves-dark teal-text"><i class="mdi-social-person small"></i><span>About</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Skills" href="#skills" class="waves-effect waves-dark teal-text"><i class="mdi-action-assessment small"></i><span>Skills</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Projects" href="#projects" class="waves-effect waves-dark teal-text"><i class="mdi-av-my-library-books small"></i><span>Projects</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Certifications" href="#certifications" class="waves-effect waves-dark teal-text"><i class="mdi-action-stars small"></i><span>Certifications</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Education" href="#education" class="waves-effect waves-dark teal-text"><i class="mdi-social-school small"></i><span>Education</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Contact" href="#contact" class="waves-effect waves-dark teal-text"><i class="mdi-content-mail small"></i><span>Contact</span></a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Mobile Trigger Nav -->
+  <nav class="hide-on-large-only trigger z-depth-1">
+    <a aria-label="Toggle mobile menu" href="#" data-activates="slide-out" class="button-collapse"><i class="mdi-navigation-menu"></i></a>
+    <div class="name-title">
+      <a id="name" aria-label="Navigate to top" href="#" class="teal-text">Thokala Trivikram Reddy</a><span class="black-text">AI & Full Stack Developer</span>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer Nav -->
+  <nav class="hide-on-large-only">
+    <ul id="slide-out" class="side-nav">
+      <li class="bold">
+        <a aria-label="Navigate to About" href="#about" class="waves-effect waves-dark teal-text"><i class="mdi-social-person small"></i><span>About</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Skills" href="#skills" class="waves-effect waves-dark teal-text"><i class="mdi-action-assessment small"></i><span>Skills</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Projects" href="#projects" class="waves-effect waves-dark teal-text"><i class="mdi-av-my-library-books small"></i><span>Projects</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Certifications" href="#certifications" class="waves-effect waves-dark teal-text"><i class="mdi-action-stars small"></i><span>Certifications</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Education" href="#education" class="waves-effect waves-dark teal-text"><i class="mdi-social-school small"></i><span>Education</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to Contact" href="#contact" class="waves-effect waves-dark teal-text"><i class="mdi-content-mail small"></i><span>Contact</span></a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Content-->
+  <main>
+
+    <!-- First Section: Hero -->
+    <section id="intro" class="section scrollspy full-height">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="col-md-9">
+          <div class="content section-padding valign" style="margin-left: 5%; margin-top: 50px;">
+            <div class="caption">
+              <h2>Hi, I'm <span class="teal">Thokala Trivikram Reddy.</span></h2>
+              <h5 style="color:#fff">A <span class="typing" style="font-weight: 400; color:#004d40"></span></h5>
+              <h5 style="font-weight: 300; line-height: 1.6;">Driven Computer Science (AIML) student with a passion for designing intelligent machine learning models and engineering robust full-stack applications.</h5>
+            </div>
+            <div class="social">
+              <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn Profile">
+                <button class="icon-btn linkedin">
+                  <i class="fa fa-linkedin"></i>
+                </button>
+              </a>
+              <a href="https://github.com" target="_blank" aria-label="GitHub Profile">
+                <button class="icon-btn github">
+                  <i class="fa fa-github"></i>
+                </button>
+              </a>
+              <a href="mailto:vikramthokala023@gmail.com" target="_blank" aria-label="Email Me">
+                <button class="icon-btn" style="background: #ea4335; color: white;">
+                  <i class="fa fa-envelope"></i>
+                </button>
+              </a>
+            </div>
+            <div class='buttons' style="margin-top: 20px;">
+              <a href="#about" class="readme">Explore Profile</a>
+              <a href="#contact" class="contactme">Get In Touch</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Second Section: About -->
+    <section id="about" class="section scrollspy">
+      <h3 class="page-title white-text teal">About Me</h3>
+      <div class="container flow-text">
+        <p>
+          I am currently pursuing my <b>B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence & Machine Learning (AIML)</b> at <i>Chadalawada Ramanamma Engineering College</i>, Andhra Pradesh.
+        </p>
+        <p>
+          My focus lies at the intersection of <b>Machine Learning, Artificial Intelligence, and Modern Full-Stack Web Development</b>. I love crafting clean, efficient code and developing scalable products that bridge complex machine learning models with accessible, responsive user interfaces.
+        </p>
+        <p>
+          Whether it's building enterprise management web applications, predictive machine learning models, or sentiment-driven recommendation engines, I thrive on tackling challenging problems and delivering high-quality solutions.
+        </p>
+        <div class="card" style="padding: 20px; border-radius: 8px; background: #fafafa;">
+          <h5 class="teal-text" style="margin-top:0; font-weight:600;">Key Strengths & Focus Areas</h5>
+          <ul style="padding-left: 20px; font-size: 16px; line-height: 1.8;">
+            <li><b>Artificial Intelligence & Machine Learning:</b> Predictive Modeling, Scikit-learn, Sentiment Analysis, Deep Learning, NLP, Reinforcement Learning.</li>
+            <li><b>Full-Stack Web Development:</b> React, Node.js, Express, Spring Boot, Flask, FastAPI, TypeScript, HTML/CSS.</li>
+            <li><b>Database Architecture:</b> Relational Modeling with MySQL, PostgreSQL, Sequelize ORM.</li>
+            <li><b>Problem Solving & Engineering:</b> Data Structures & Algorithms, Systems Design, DBMS, Agile Collaboration.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Third Section: Skills -->
+    <section id="skills" class="section scrollspy">
+      <h3 class="page-title white-text teal">Technical Skills</h3>
+      <div class="container">
+        
+        <!-- Programming Languages -->
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Languages & Core Tools</h4>
+            <div style="margin-top: 15px;">
+              <span class="skill-chip"><i class="fa fa-code"></i> Python</span>
+              <span class="skill-chip"><i class="fa fa-code"></i> C++</span>
+              <span class="skill-chip"><i class="fa fa-code"></i> Java</span>
+              <span class="skill-chip"><i class="fa fa-database"></i> SQL</span>
+              <span class="skill-chip"><i class="fa fa-html5"></i> HTML / CSS</span>
+              <span class="skill-chip"><i class="fa fa-code"></i> TypeScript</span>
+              <span class="skill-chip"><i class="fa fa-git"></i> Git / GitHub</span>
+              <span class="skill-chip"><i class="fa fa-terminal"></i> IntelliJ & VS Code</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Frameworks & Libraries</h4>
+            <div style="margin-top: 15px;">
+              <span class="skill-chip"><i class="fa fa-cubes"></i> React</span>
+              <span class="skill-chip"><i class="fa fa-server"></i> Node.js</span>
+              <span class="skill-chip"><i class="fa fa-server"></i> Express</span>
+              <span class="skill-chip"><i class="fa fa-leaf"></i> Spring Boot</span>
+              <span class="skill-chip"><i class="fa fa-flask"></i> Flask</span>
+              <span class="skill-chip"><i class="fa fa-bolt"></i> FastAPI</span>
+              <span class="skill-chip"><i class="fa fa-cogs"></i> Scikit-learn</span>
+              <span class="skill-chip"><i class="fa fa-database"></i> Sequelize ORM</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Databases & Core CS -->
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Databases & Core Computer Science</h4>
+            <div style="margin-top: 15px;">
+              <span class="skill-chip"><i class="fa fa-database"></i> MySQL</span>
+              <span class="skill-chip"><i class="fa fa-database"></i> PostgreSQL</span>
+              <span class="skill-chip"><i class="fa fa-sitemap"></i> Data Structures & Algorithms</span>
+              <span class="skill-chip"><i class="fa fa-hdd-o"></i> Database Management Systems (DBMS)</span>
+              <span class="skill-chip"><i class="fa fa-desktop"></i> Operating Systems</span>
+              <span class="skill-chip"><i class="fa fa-brain"></i> Artificial Intelligence</span>
+              <span class="skill-chip"><i class="fa fa-line-chart"></i> Machine Learning</span>
+              <span class="skill-chip"><i class="fa fa-network-wired"></i> Deep Learning</span>
+              <span class="skill-chip"><i class="fa fa-gamepad"></i> Reinforcement Learning</span>
+              <span class="skill-chip"><i class="fa fa-comments"></i> Natural Language Processing (NLP)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Soft Skills & Methodologies</h4>
+            <div style="margin-top: 15px;">
+              <span class="skill-chip"><i class="fa fa-check-circle"></i> Analytical Problem Solving</span>
+              <span class="skill-chip"><i class="fa fa-users"></i> Agile Collaboration</span>
+              <span class="skill-chip"><i class="fa fa-file-text-o"></i> Technical Documentation</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Fourth Section: Projects -->
+    <section id="projects" class="section scrollspy">
+      <h3 class="page-title white-text teal">Featured Projects</h3>
+      <div class="container">
+        <div class="row">
+
+          <!-- Project 1: Anush Aqua Farms -->
+          <div class="col s12 m10 offset-m1">
+            <div class="card large" style="height: auto; min-height: 380px;">
+              <div class="card-content">
+                <span class="card-title teal-text" style="font-weight:700;">Anush Aqua Farms</span>
+                <div class="project-tech">
+                  <i class="fa fa-tags"></i> React | Node.js | MySQL | Sequelize | TypeScript | Express
+                </div>
+                <p style="margin-bottom: 15px; font-size: 15px;">
+                  Developed a full-stack enterprise management system for water delivery, featuring a decoupled architecture with a TypeScript/React frontend and a Node.js/Express backend.
+                </p>
+                <ul style="list-style-type: disc; padding-left: 20px; font-size: 14px; line-height: 1.6;">
+                  <li><b>Decoupled Full-Stack Architecture:</b> Built a high-performance TypeScript/React frontend connected via RESTful API services to a Node.js and Express server.</li>
+                  <li><b>Automated Subscription Engine:</b> Engineered a complex recurring order scheduler (daily, weekly, monthly) integrated with a multi-channel payment simulator supporting UPI, Cards, and Cash on Delivery (COD).</li>
+                  <li><b>Administrative Command Center:</b> Built real-time order orchestration and inventory tracking dashboards using Sequelize ORM for robust relational data handling.</li>
+                </ul>
+              </div>
+              <div class="card-action">
+                <a href="https://github.com" target="_blank" class="btn waves-effect waves-light teal" style="color:#fff;"><i class="fa fa-github left"></i> GitHub Code</a>
+                <a href="#" class="btn waves-effect waves-light blue-grey" style="color:#fff;"><i class="fa fa-external-link left"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: IPL Win Predictor -->
+          <div class="col s12 m10 offset-m1">
+            <div class="card large" style="height: auto; min-height: 380px;">
+              <div class="card-content">
+                <span class="card-title teal-text" style="font-weight:700;">IPL Win Predictor</span>
+                <div class="project-tech">
+                  <i class="fa fa-tags"></i> Flask | Machine Learning | Scikit-learn | Python | Logistic Regression | Random Forest
+                </div>
+                <p style="margin-bottom: 15px; font-size: 15px;">
+                  Engineered a predictive machine learning model to forecast match outcomes in real-time with an 85% accuracy rate.
+                </p>
+                <ul style="list-style-type: disc; padding-left: 20px; font-size: 14px; line-height: 1.6;">
+                  <li><b>Predictive ML Modeling:</b> Evaluated multiple algorithms and implemented Logistic Regression and Random Forest models achieving 85% classification accuracy.</li>
+                  <li><b>LLM-Driven Synthetic Data Curation:</b> Preprocessed and augmented a custom dataset generated via LLM prompt engineering to simulate realistic, dynamic in-game scenarios.</li>
+                  <li><b>Interactive Web Interface:</b> Deployed a responsive Flask UI visualizing win probabilities based on dynamic parameters such as target runs, overs remaining, and wickets lost.</li>
+                  <li><b>Model Serialization:</b> Utilized Pickle for efficient model serialization, allowing instant inference in production.</li>
+                </ul>
+              </div>
+              <div class="card-action">
+                <a href="https://github.com" target="_blank" class="btn waves-effect waves-light teal" style="color:#fff;"><i class="fa fa-github left"></i> GitHub Code</a>
+                <a href="#" class="btn waves-effect waves-light blue-grey" style="color:#fff;"><i class="fa fa-external-link left"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: Mental Wellness Recommendation System -->
+          <div class="col s12 m10 offset-m1">
+            <div class="card large" style="height: auto; min-height: 360px;">
+              <div class="card-content">
+                <span class="card-title teal-text" style="font-weight:700;">Mental Wellness Recommendation System</span>
+                <div class="project-tech">
+                  <i class="fa fa-tags"></i> Flask | YouTube API v3 | Sentiment Analysis | Render | Jinja2 | CSS
+                </div>
+                <p style="margin-bottom: 15px; font-size: 15px;">
+                  Engineered a personalized recommendation engine using user-sentiment analysis to curate tailored mental wellness resources.
+                </p>
+                <ul style="list-style-type: disc; padding-left: 20px; font-size: 14px; line-height: 1.6;">
+                  <li><b>Sentiment Analysis Engine:</b> Developed an NLP-based sentiment analysis pipeline to evaluate user inputs and determine psychological state indicators.</li>
+                  <li><b>API Integration & Optimization:</b> Integrated YouTube Data API v3 to query, filter, and rank curated educational content, reducing search friction by 40%.</li>
+                  <li><b>Seamless Deployment:</b> Designed a cross-device responsive UI using Jinja2 templates and CSS, successfully deploying the application to Render.</li>
+                </ul>
+              </div>
+              <div class="card-action">
+                <a href="https://github.com" target="_blank" class="btn waves-effect waves-light teal" style="color:#fff;"><i class="fa fa-github left"></i> GitHub Code</a>
+                <a href="#" class="btn waves-effect waves-light blue-grey" style="color:#fff;"><i class="fa fa-external-link left"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Fifth Section: Certifications -->
+    <section id="certifications" class="section scrollspy">
+      <h3 class="page-title white-text teal">Certifications & Achievements</h3>
+      <div class="container">
+        <div class="row">
+          
+          <div class="col s12 m4">
+            <div class="cert-card">
+              <span class="cert-badge">Elite + Gold</span>
+              <h5 style="font-size: 1.1rem; font-weight: 600; color: #004d40; margin-top: 10px;">NPTEL / Swayam</h5>
+              <p style="font-size: 0.95rem; color: #555;">Understanding Incubation And Entrepreneurship</p>
+              <span style="font-size: 0.85rem; color: #888;">Certified Excellence</span>
+            </div>
+          </div>
+
+          <div class="col s12 m4">
+            <div class="cert-card">
+              <span class="cert-badge" style="background: #0288d1;">Internship</span>
+              <h5 style="font-size: 1.1rem; font-weight: 600; color: #004d40; margin-top: 10px;">EXCELR</h5>
+              <p style="font-size: 0.95rem; color: #555;">Python Full Stack Development Internship</p>
+              <span style="font-size: 0.85rem; color: #888;">Hands-on Project Training</span>
+            </div>
+          </div>
+
+          <div class="col s12 m4">
+            <div class="cert-card">
+              <span class="cert-badge" style="background: #388e3c;">Verified</span>
+              <h5 style="font-size: 1.1rem; font-weight: 600; color: #004d40; margin-top: 10px;">Udemy</h5>
+              <p style="font-size: 0.95rem; color: #555;">Python Full Stack Development Certification</p>
+              <span style="font-size: 0.85rem; color: #888;">Full Stack Specialization</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Sixth Section: Education -->
+    <section id="education" class="section scrollspy">
+      <h3 class="page-title white-text teal">Education</h3>
+      <div class="container">
+        <div class="row">
+
+          <!-- Engineering -->
+          <div class="col s12 m12 l12">
+            <div class="card">
+              <div class="card-content">
+                <p>
+                  <span class="card-title" style="font-weight:600;"><a href="#" class="teal-text hoverline">Chadalawada Ramanamma Engineering College</a></span>
+                </p>
+                <p class="brown-text">Andhra Pradesh, India</p>
+                <p style="margin-top: 8px;">
+                  <b>Degree: </b>B.Tech in Computer Science and Engineering (AIML)
+                  <br>
+                  <b>Duration: </b>Aug 2023 – Present
+                  <br>
+                  <b>Current CGPA: </b><span class="teal-text" style="font-weight:bold;">7.12 / 10.0</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Intermediate -->
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-content">
+                <p>
+                  <span class="card-title" style="font-weight:600;"><a href="#" class="teal-text hoverline">Board of Intermediate Education</a></span>
+                </p>
+                <p class="brown-text">Andhra Pradesh, India</p>
+                <p style="margin-top: 8px;">
+                  <b>Stream: </b>MPC (Mathematics, Physics, Chemistry)
+                  <br>
+                  <b>Duration: </b>Aug 2021 – 2023
+                  <br>
+                  <b>Total CGPA: </b><span class="teal-text" style="font-weight:bold;">7.23 / 10.0</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- High School -->
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-content">
+                <p>
+                  <span class="card-title" style="font-weight:600;"><a href="#" class="teal-text hoverline">Z P High School, Jakkidona</a></span>
+                </p>
+                <p class="brown-text">Chittoor District, Andhra Pradesh, India</p>
+                <p style="margin-top: 8px;">
+                  <b>Qualification: </b>Secondary School Certificate (SSC)
+                  <br>
+                  <b>Duration: </b>Aug 2016 – 2021
+                  <br>
+                  <b>Total Marks / CGPA: </b><span class="teal-text" style="font-weight:bold;">88.16% (88.16)</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Seventh Section: Contact -->
+    <section id="contact" class="section scrollspy full-height">
+      <h3 class="page-title white-text teal">Contact Me</h3>
+      <div class="container">
+        <p style="font-size: 1.1rem; margin-bottom: 25px;">
+          Feel free to reach out to me for project inquiries, collaborations, or job opportunities!
+        </p>
+
+        <p>
+          <a aria-label="Call Trivikram" href="tel:+919346834419" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped" data-tooltip="Call Me"><i class="fa fa-phone"></i></a>
+          <a href="tel:+919346834419" class="hoverline" style="font-size: 1.1rem; margin-left: 15px; font-weight: 500;">+91-9346834419</a>
+        </p>
+        <p>
+          <a aria-label="Email Trivikram" href="mailto:vikramthokala023@gmail.com" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped" data-tooltip="Email Me"><i class="fa fa-envelope"></i></a>
+          <a href="mailto:vikramthokala023@gmail.com" class="hoverline" style="font-size: 1.1rem; margin-left: 15px; font-weight: 500;">vikramthokala023@gmail.com</a>
+        </p>
+        <p>
+          <a aria-label="Location" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped" data-tooltip="Location"><i class="fa fa-map-marker"></i></a>
+          <span style="font-size: 1.1rem; margin-left: 15px; font-weight: 500; color: #333;">Andhra Pradesh, India</span>
+        </p>
+        <p>
+          <a aria-label="GitHub" href="https://github.com" target="_blank" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped" data-tooltip="GitHub Profile"><i class="fa fa-github"></i></a>
+          <a href="https://github.com" target="_blank" class="hoverline" style="font-size: 1.1rem; margin-left: 15px; font-weight: 500;">GitHub Profile</a>
+        </p>
+        <p>
+          <a aria-label="LinkedIn" href="https://linkedin.com" target="_blank" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped" data-tooltip="LinkedIn Profile"><i class="fa fa-linkedin"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="hoverline" style="font-size: 1.1rem; margin-left: 15px; font-weight: 500;">LinkedIn Profile</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- typed.js -->
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script type="text/javascript">
+    var typed = new Typed('.typing', {
+      strings: [
+        "AIML Engineer", 
+        "Full Stack Developer", 
+        "Machine Learning Specialist", 
+        "Python Developer", 
+        "Problem Solver"
+      ],
+      loop: true,
+      typeSpeed: 70,
+      backSpeed: 40
+    });
+  </script>
+
+  <!-- jQuery-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+  <!-- Materialize - Compiled and minified JavaScript-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js"></script>
+  <script>
+    // Materialize Initializers
+    $(document).ready(function () {
+      $(".scrollspy").scrollSpy();
+      $(".button-collapse").sideNav({
+        menuWidth: 240,
+        edge: "left",
+        closeOnClick: true
+      });
+    });
+  </script>
+</body>
+
+</html>
